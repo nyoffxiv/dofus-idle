@@ -1,0 +1,563 @@
+﻿Região;ID da subárea;Subárea;Nível da subárea;Mapas cadastrados;Mapas de caça;Espécies de monstros;Tipos de recursos;Pontos de coleta
+Amakna;812;Base dos Justiceiros;0;17;0;0;0;0
+Amakna;775;Cercado de Instância;0;0;0;0;0;0
+Amakna;1116;Hall de guilda amakniana;0;4;0;0;0;0
+Amakna;180;Castelo de Amakna;1;79;0;0;11;30
+Amakna;1034;Mina Dopa;1;21;0;0;6;150
+Amakna;488;Porão da Biblioteca;1;4;0;0;1;6
+Amakna;29;Túneis Subterrâneos;1;61;39;4;10;248
+Amakna;10;Vilarejo de Amakna;10;140;54;5;18;79
+Amakna;485;Campo de Amakna;15;26;14;4;11;51
+Amakna;27;Costa de Mota;15;4;4;4;1;46
+Amakna;1;Porto de Madrestam;15;78;45;4;15;171
+Amakna;479;Rio Kawaii;15;20;16;4;11;178
+Amakna;179;Canto dos Bawos;20;13;9;4;4;34
+Amakna;5;Canto dos Papatudos;20;39;36;4;9;206
+Amakna;481;Clareira de Bruce Bulgur;20;12;12;4;8;26
+Amakna;4;Floresta de Amakna;20;89;74;4;23;336
+Amakna;482;Milibosque;20;37;21;7;8;64
+Amakna;39;Toca dos Ladinos;25;2;0;0;0;0
+Amakna;276;Acampamento dos Goblins;30;18;10;4;10;43
+Amakna;3;Campo dos Ingals;30;53;42;6;17;632
+Amakna;6;Cemitério;30;23;17;6;8;45
+Amakna;7;Criptas do Cemitério;30;23;13;14;3;21
+Amakna;22;Limites da Floresta Maléfica;30;30;26;4;11;53
+Amakna;170;Planície dos Scarafolhas;30;82;63;6;20;573
+Amakna;8;Acampamento dos Bworks;40;25;14;5;11;90
+Amakna;1018;Akademia dos Gobs;40;8;0;0;0;0
+Amakna;297;Calabouço dos Scarafolhas;40;10;0;0;0;0
+Amakna;516;Calabouço dos Skeletos;40;9;0;0;0;0
+Amakna;201;Calabouço dos Tofus;40;9;0;0;0;0
+Amakna;2;Montanha dos Smagadores;40;67;33;10;14;59
+Amakna;492;Passagem para Brakmar;40;7;7;4;0;0
+Amakna;103;Território dos Bandidos;40;49;42;4;23;297
+Amakna;277;Vilarejo dos Bworks;40;16;9;6;2;3
+Amakna;491;Calabouço das Larvas;50;18;0;0;0;0
+Amakna;284;Calabouço dos Bworks;50;9;0;0;0;0
+Amakna;528;Calabouço dos Ferreiros;50;14;0;0;0;0
+Amakna;181;Cloaca de Amakna;50;24;22;4;5;204
+Amakna;480;Montanha Baixa dos Smagadores;50;36;23;10;16;77
+Amakna;755;Ninho do Kwakwa;50;7;0;0;0;0
+Amakna;12;Península das Gelatinas;50;18;17;3;11;140
+Amakna;23;Península dos Dragovos;60;55;55;4;15;264
+Amakna;31;Pântanos de Amakna;60;10;10;4;2;19
+Amakna;243;Picos Rochosos dos Smagadores;70;12;0;0;0;0
+Amakna;920;Prova de Draegnerys;70;7;0;0;0;0
+Amakna;779;Território subterrâneo dos Porkos;80;9;0;0;2;5
+Amakna;11;Território dos Porkos;90;35;15;2;17;217
+Amakna;316;Túneis Subterrâneos dos Dragovos;90;6;6;4;0;0
+Amakna;315;Vilarejo dos Dragovos;90;26;22;4;8;26
+Amakna;919;Covil do Kharnossauro;100;7;0;0;0;0
+Amakna;314;Santuário dos Dragovos;110;26;26;4;0;0
+Amakna;325;Antro de Crocabulia;120;7;0;0;0;0
+Amakna;780;Tofuleiro Real;120;9;0;0;0;0
+Amakna;339;Esconderijo de Sphincter Cell;150;7;0;0;0;0
+Animotopia;883;Animotopia;180;43;34;4;1;19
+Animotopia;884;Acampamento do Conde Razof;190;7;0;0;0;0
+Anomalias temporais;916;Anomalias temporais;200;25;0;0;0;0
+Arenas de Gultar;750;Arenas de Gultar;200;155;0;0;0;0
+Arquipélago das Escamas;917;Crocuzko;200;37;30;4;2;27
+Arquipélago das Escamas;906;Ilha Kuazyman;200;4;0;0;0;0
+Arquipélago das Escamas;905;Ilha de Crocatan;200;4;0;0;0;0
+Arquipélago das Escamas;918;Santuário de Torkelônia;200;7;0;0;0;0
+Arquipélago das Escamas;907;Tikateno;200;13;0;0;0;0
+Arquipélago de Valonia;1024;Nova Albuera;1;25;0;0;1;1
+Arquipélago de Valonia;1023;Velha Albuera;1;14;0;0;1;1
+Arquipélago de Valonia;1026;Floresta Nevada;40;33;31;4;1;51
+Arquipélago de Valonia;1025;Túneis Subterrâneos de Albuera;40;6;5;4;0;0
+Arquipélago de Valonia;1022;Refúgio Silvestre;50;7;0;0;0;0
+Arquipélago de Valonia;1027;Galerias de Ereboria;180;45;35;4;1;20
+Arquipélago de Valonia;1028;Bastião dos Martelos Amargos;190;8;0;0;0;0
+Arquipélago de Valonia;1031;Ereboria;190;9;0;0;0;0
+Arquipélago de Valonia;1030;Câmara das maldições;200;7;0;0;0;0
+Arquipélago de Valonia;1029;Ephedrya;200;32;32;4;2;23
+Arquipélago de Vulkânia;767;Cratera Bdela;30;10;9;6;1;4
+Arquipélago de Vulkânia;763;Floresta de Skavad Eyra;30;16;16;6;5;51
+Arquipélago de Vulkânia;773;Pontomai;30;4;0;0;0;0
+Arquipélago de Vulkânia;762;Vilarejo de Vulkânia;30;20;19;1;3;29
+Arquipélago de Vulkânia;774;Vulkorog;30;4;0;0;0;0
+Arquipélago de Vulkânia;772;Vulkânia;30;5;0;0;1;1
+Arquipélago de Vulkânia;771;Cratera Baite;50;25;0;0;0;0
+Arquipélago de Vulkânia;764;Floresta de Spartana;60;21;21;6;3;24
+Arquipélago de Vulkânia;768;Cratera Fosa;70;10;10;6;1;3
+Arquipélago de Vulkânia;769;Cratera Toide;120;10;10;6;1;4
+Arquipélago de Vulkânia;765;Floresta de Strate Grafya;120;18;18;6;5;50
+Arquipélago de Vulkânia;770;Cratera Peuta;170;10;10;6;1;2
+Arquipélago de Vulkânia;766;Floresta de Ponfarr;170;23;22;6;4;33
+Astrub;1118;Hall de guilda astrubiana;0;4;0;0;0;0
+Astrub;95;Cidade de Astrub;10;138;52;6;19;188
+Astrub;99;Túneis Subterrâneos de Astrub;10;8;0;0;8;69
+Astrub;335;Angra de Astrub;15;40;35;4;2;55
+Astrub;98;Campos de Astrub;15;63;52;4;19;630
+Astrub;173;Pradarias de Astrub;15;55;55;4;19;257
+Astrub;336;Castelo Arenoso;20;8;0;0;0;0
+Astrub;100;Esgoto de Astrub;20;8;0;0;3;96
+Astrub;97;Floresta de Astrub;20;70;69;4;16;442
+Astrub;306;Granja do Girassol Faminto;20;7;0;0;0;0
+Astrub;96;Pedreira de Astrub;20;50;35;4;5;62
+Astrub;30;Tainela;20;50;27;4;11;60
+Astrub;102;Cemitério de Astrub;30;41;39;4;6;17
+Astrub;82;Pátio do Papatudo Real;30;8;0;0;0;0
+Astrub;843;Toca dos Vilinsetos;30;5;5;4;0;0
+Astrub;842;Esconderijo do Karoblatta;40;10;0;0;0;0
+Atol dos Possuídos;969;Pandamonium;200;11;10;4;0;0
+Atol dos Possuídos;967;Porto dos Devastadores;200;20;18;4;0;0
+Atol dos Possuídos;968;Ritual de Kabaal;200;7;0;0;0;0
+Baía de Sufokia;1048;Escavações sufokianas;0;9;0;0;0;0
+Baía de Sufokia;1117;Hall de guilda sufokiana;0;7;0;0;0;0
+Baía de Sufokia;32;Sufokia;10;147;72;5;6;222
+Baía de Sufokia;797;Templo das Alianças;10;6;0;0;3;5
+Baía de Sufokia;490;Litoral sufokiano;40;21;21;4;9;112
+Baía de Sufokia;1119;Bacia das Marmulas;60;32;31;5;0;0
+Baía de Sufokia;849;Rochedo dos Sacrificados;140;5;0;0;0;0
+Baía de Sufokia;807;Aquódromo do Merkator;200;7;0;0;0;0
+Baía de Sufokia;805;Salas das Correntes;200;13;13;3;13;31
+Baía de Sufokia;806;Salas dos Abismos;200;12;12;3;0;0
+Baía de Sufokia;804;Salas dos Respingos;200;12;12;3;6;22
+Bonta;984;Residência bontariana;0;44;0;0;1;1
+Bonta;975;Coração Imaculado;10;68;26;6;1;2
+Bonta;1112;Hall de guilda bontariana;10;6;0;0;0;0
+Bonta;43;Litoral Iridescente;10;71;69;4;13;171
+Bonta;974;Portos de Marfim;10;15;11;6;0;0
+Bonta;976;Promontório do Céu;10;49;12;6;0;0
+Bonta;973;Subúrbio dos Artesãos;10;62;34;6;1;1
+Bonta;279;Pastagens de Bonta;15;0;0;0;0;0
+Bonta;59;Cemitério dos Heróis;40;62;51;4;6;37
+Bonta;1011;Canais Pestilentos;100;19;18;5;0;0
+Bonta;1013;Despensa do Rato Branco;110;8;0;0;0;0
+Brakmar;1113;Hall de guilda brakmariana;0;6;0;0;0;0
+Brakmar;983;Residência brakmariana;0;70;0;0;0;0
+Brakmar;982;A bigorna;10;45;24;6;0;0
+Brakmar;977;A couraça;10;55;18;6;1;11
+Brakmar;980;A panela;10;44;16;6;0;0
+Brakmar;978;A âncora;10;30;17;6;0;0
+Brakmar;61;Cemitério dos Torturados;40;71;48;4;1;14
+Brakmar;280;Limites de Brakmar;40;77;70;4;0;0
+Brakmar;886;Haras de Brakmar;60;40;38;4;4;54
+Brakmar;985;Entranhas de Brakmar;100;23;22;5;8;38
+Brakmar;1010;Armadilha para Cacamundongo do Rato Negro - Sexta sala;110;7;0;0;0;0
+Brakmar;887;Labirinto dos Ventos Deletérios;180;13;0;0;0;0
+Centro do Mundo;940;Caverna da Consciência;200;2;0;0;0;0
+Convenção;1021;Teste convencionado;20;12;9;2;63;86
+Destino do Mundo;908;Destino do Mundo;200;5;0;0;0;0
+Dimensão Abissal;964;Dimensão Abissal;140;0;0;0;0;0
+Dimensão Efêmera;970;Dimensão Efêmera;5;11;0;0;0;0
+Dimensão Efêmera;966;Ecaflip City;5;9;0;0;0;0
+Dimensão Efêmera;1020;Liga de Osatopia;200;26;0;0;0;0
+Dimensão Obscura;813;Dimensão Obscura;180;15;15;4;1;1
+Dimensão Obscura;814;Pirâmide do Sombra;190;9;0;0;0;0
+Dimensão dos Cavaleiros;927;Deserto de Miséria;200;26;24;4;0;0
+Dimensão dos Cavaleiros;926;Feridas de Guerra;200;26;19;4;0;0
+Dimensão dos Cavaleiros;933;Ferros da Tirania;200;7;0;0;0;0
+Dimensão dos Cavaleiros;925;Galé de Servidão;200;23;21;4;0;0
+Dimensão dos Cavaleiros;928;Reino Corrompido;200;24;21;4;0;0
+Dimensão dos Cavaleiros;932;Sentença da Balança;200;7;0;0;0;0
+Dimensão dos Cavaleiros;931;Trono de Sangue;200;7;0;0;0;0
+Dimensão dos Cavaleiros;930;Árvore da Morte;200;7;0;0;0;0
+Domínio dos filhos de Ecaflip;858;Confins de Ecafliperama;5;3;0;0;0;0
+Ecafliperama;855;Pedras da Elevação;100;33;30;4;0;0
+Ecafliperama;852;Miausoléu do Repulgnante;110;4;0;0;0;0
+Ecafliperama;856;Lande Peluda;150;24;20;4;0;0
+Ecafliperama;853;Platô do Ush;160;4;0;0;0;0
+Ecafliperama;854;Desafio do Gatolho;200;6;0;0;0;0
+Ecafliperama;857;Templo do Kerubim;200;24;21;4;2;17
+Eliocalipse;935;Futuro imprevisto;200;21;0;0;0;0
+Eliocalipse;929;Santuário da Última Esperança;200;6;0;0;0;0
+Eliocalipse;939;Tempestade do Eliocalipse;200;8;0;0;0;0
+Enutropia;820;Crisol dos Abastados;90;22;22;4;1;18
+Enutropia;823;Fábrica do Malefisko;100;4;0;0;0;0
+Enutropia;821;Pedreira Aurífera;140;16;13;4;1;10
+Enutropia;824;Galeria do Perfuror;150;4;0;0;0;0
+Enutropia;826;Forte Zoro;200;11;11;4;1;11
+Enutropia;825;Palácio do Rei Nidas;200;6;0;0;0;0
+Enutropia;822;Retiro dos Eternos;200;20;15;4;1;14
+Espetárida;872;Dunas das Ossadas;70;31;24;4;2;2
+Espetárida;874;Porto de Saarrakech;70;10;0;0;0;0
+Espetárida;875;Cemitério dos Mastodontes;80;7;0;0;0;0
+Espetárida;873;Território Cacterra;120;44;30;4;2;11
+Espetárida;876;Caverna de El Piko;130;7;0;0;0;0
+Espetárida;879;Cidade Esquecida;160;18;13;4;1;3
+Espetárida;878;Desfiladeiro dos Ventos Uivantes;160;38;27;4;0;0
+Espetárida;880;Tripa do Ver Medo;170;7;0;0;0;0
+Espetárida;882;Câmara de Tal Kasha;200;7;0;0;0;0
+Espetárida;881;Pirâmide Maldita;200;28;26;4;0;0
+Estepes de Sidimote;57;Desolação de Sidimote;60;133;112;4;3;90
+Estepes de Sidimote;891;Forja do Vulcão;60;7;0;0;2;14
+Estepes de Sidimote;756;Laboratório de Brumen Tinctorias;70;7;0;0;0;0
+Estepes de Sidimote;526;Caminho das Caravanas;80;104;93;4;6;77
+Estepes de Sidimote;522;Morro dos Uivos;90;93;90;4;7;96
+Estepes de Sidimote;888;Tenda dos Riktus Mágikus;90;7;0;0;0;0
+Estepes de Sidimote;213;Toca do Mulobo;100;11;0;0;0;0
+Estepes de Sidimote;495;Caverna dos Fungos;170;41;38;4;3;19
+Estepes de Sidimote;889;Domínio dos Fungos;170;37;32;4;1;1
+Estepes de Sidimote;71;Gisgul;170;74;42;5;2;7
+Estepes de Sidimote;94;Gruta do Bworker;180;7;0;0;0;0
+Estepes de Sidimote;494;Templo do Grande Ugah;180;13;0;0;0;0
+Estepes de Sidimote;803;Templo Maldito de Araknas;190;6;0;0;0;0
+Estepes de Sidimote;896;Degraus Magmáticos;200;45;40;4;0;0
+Estepes de Sidimote;890;Mansão de Dezist;200;7;0;0;0;0
+Estepes de Sidimote;517;Terras Profanadas;200;119;110;4;1;1
+Estepes de Sidimote;898;Torre de Solar;200;9;0;0;0;0
+Expedições;1088;Expedição da Audácia - Galeria do Perfuror;150;1;0;0;0;0
+Expedições;1089;Expedição da Bravura - Galeria do Perfuror;150;1;0;0;0;0
+Expedições;1086;Expedição da Audácia - Gruta da Kanígrula;160;2;0;0;0;0
+Expedições;1073;Expedição da Audácia - Sala do Minotot;160;1;0;0;0;0
+Expedições;1087;Expedição da Bravura - Gruta da Kanígrula;160;2;0;0;0;0
+Expedições;1074;Expedição da Bravura - Sala do Minotot;160;1;0;0;0;0
+Expedições;1094;Expedição da Audácia - Relogium de XLII;170;1;0;0;0;0
+Expedições;1095;Expedição da Bravura - Relogium de XLII;170;1;0;0;0;0
+Expedições;1071;Expedição da Audácia - Gruta do Bworker;180;2;0;0;0;0
+Expedições;1090;Expedição da Audácia - Porão do Toxolias;180;1;0;0;0;0
+Expedições;1072;Expedição da Bravura - Gruta do Bworker;180;2;0;0;0;0
+Expedições;1091;Expedição da Bravura - Porão do Toxolias;180;1;0;0;0;0
+Expedições;1075;Expedição da Audácia - Calabouço da Mina de Kifril;190;2;0;0;0;0
+Expedições;1110;Expedição da Audácia - Pirâmide do Sombra;190;2;0;0;0;0
+Expedições;1076;Expedição da Bravura - Calabouço da Mina de Kifril;190;2;0;0;0;0
+Expedições;1111;Expedição da Bravura - Pirâmide do Sombra;190;2;0;0;0;0
+Expedições;1055;Expedição - Antro de Crocabulia;200;2;0;0;0;0
+Expedições;1059;Expedição - Antro do Blop Arco-Íris Real;200;1;0;0;0;0
+Expedições;1070;Expedição - Antro do Dragão-Porco;200;1;0;0;0;0
+Expedições;1060;Expedição - Armadilha do Rato Negro;200;2;0;0;0;0
+Expedições;1057;Expedição - Biblioteca do Mestre Corvoc;200;2;0;0;0;0
+Expedições;1061;Expedição - Calabouço dos Bworks;200;2;0;0;0;0
+Expedições;1054;Expedição - Calabouço dos Ferreiros;200;2;0;0;0;0
+Expedições;1069;Expedição - Calabouço dos Scarafolhas;200;2;0;0;0;0
+Expedições;1065;Expedição - Calabouço dos Skeletos;200;2;0;0;0;0
+Expedições;1068;Expedição - Castelo Arenoso;200;2;0;0;0;0
+Expedições;1066;Expedição - Caverna do Tronkoso;200;2;0;0;0;0
+Expedições;1056;Expedição - Centro do Labirinto do Minotoror;200;1;0;0;0;0
+Expedições;1053;Expedição - Clareira do Carvalho Mole;200;2;0;0;0;0
+Expedições;1063;Expedição - Despensa do Rato Branco;200;2;0;0;0;0
+Expedições;1058;Expedição - Granja do Girassol Faminto;200;2;0;0;0;0
+Expedições;1062;Expedição - Picos Rochosos dos Smagadores;200;2;0;0;0;0
+Expedições;1052;Expedição - Pátio do Papatudo Real;200;2;0;0;0;0
+Expedições;1064;Expedição - Toca do Mulobo;200;1;0;0;0;0
+Expedições;1051;Expedição - Tofuleiro Real;200;2;0;0;0;0
+Expedições;1067;Expedição - Árvore de Moon;200;2;0;0;0;0
+Expedições;1084;Expedição da Audácia - Aquódromo do Merkator;200;2;0;0;0;0
+Expedições;1092;Expedição da Audácia - Barriga da Baleia;200;2;0;0;0;0
+Expedições;1081;Expedição da Audácia - Calabouço do Conde Traspafrent;200;2;0;0;0;0
+Expedições;1106;Expedição da Audácia - Cervejaria do rei Dazak;200;2;0;0;0;0
+Expedições;1079;Expedição da Audácia - Forjafria de Missiz Frizz;200;2;0;0;0;0
+Expedições;1102;Expedição da Audácia - Mirante de Ilyzaelle;200;2;0;0;0;0
+Expedições;1096;Expedição da Audácia - Navio do Capitão Meno;200;2;0;0;0;0
+Expedições;1100;Expedição da Audácia - Palácio de Dentinea;200;2;0;0;0;0
+Expedições;1077;Expedição da Audácia - Salões Privados de Klim;200;2;0;0;0;0
+Expedições;1098;Expedição da Audácia - Templo de Katulu;200;2;0;0;0;0
+Expedições;1104;Expedição da Audácia - Torre de Solar;200;2;0;0;0;0
+Expedições;1108;Expedição da Audácia - Trono de Sangue;200;2;0;0;0;0
+Expedições;1085;Expedição da Bravura - Aquódromo do Merkator;200;2;0;0;0;0
+Expedições;1093;Expedição da Bravura - Barriga da Baleia;200;2;0;0;0;0
+Expedições;1082;Expedição da Bravura - Calabouço do Conde Traspafrent;200;2;0;0;0;0
+Expedições;1107;Expedição da Bravura - Cervejaria do rei Dazak;200;2;0;0;0;0
+Expedições;1080;Expedição da Bravura - Forjafria de Missiz Frizz;200;2;0;0;0;0
+Expedições;1103;Expedição da Bravura - Mirante de Ilyzaelle;200;2;0;0;0;0
+Expedições;1097;Expedição da Bravura - Navio do Capitão Meno;200;2;0;0;0;0
+Expedições;1101;Expedição da Bravura - Palácio de Dentinea;200;2;0;0;0;0
+Expedições;1078;Expedição da Bravura - Salões Privados de Klim;200;2;0;0;0;0
+Expedições;1099;Expedição da Bravura - Templo de Katulu;200;2;0;0;0;0
+Expedições;1105;Expedição da Bravura - Torre de Solar;200;2;0;0;0;0
+Expedições;1109;Expedição da Bravura - Trono de Sangue;200;2;0;0;0;0
+Externam;1014;Mar de Pó;200;3;0;0;0;0
+Externam;894;Necrópole;200;6;0;0;0;0
+Feira do Trool;84;Feira do Trool;1;36;0;0;2;3
+Feira do Trool;702;Casa Fantasma;40;7;0;0;0;0
+Fenda do Megalodon;1133;Falésia Submersa;200;9;9;4;1;4
+Fenda do Megalodon;1135;Ossuário Abissal;200;6;6;6;1;4
+Fenda do Megalodon;1132;Platô da Morestade;200;10;10;3;1;7
+Fenda do Megalodon;1131;Posto Avançado dos Exploradores;200;7;7;2;1;4
+Fenda do Megalodon;1136;Profundezas de Willorca;200;2;0;0;0;0
+Fenda do Megalodon;1134;Toca do Carangnante;200;9;9;4;1;4
+Floresta Maléfica;1017;Campo de abóbowa;100;7;7;1;0;0
+Floresta Maléfica;784;Horta de Relouin;100;9;0;0;0;0
+Floresta Maléfica;9;Labirinto do Dark Vlad;140;59;46;4;12;99
+Floresta Maléfica;1019;Orla encantada;140;16;0;0;3;18
+Floresta Maléfica;1016;Monte do sono profundo;150;7;0;0;0;0
+Floresta dos Arvraknídeos;169;Limites da Floresta dos Arvraknídeos;40;82;68;7;19;153
+Floresta dos Arvraknídeos;33;Bosque das Arak-hai;80;85;70;11;17;95
+Floresta dos Arvraknídeos;168;Floresta Sombria;80;40;30;5;7;35
+Floresta dos Arvraknídeos;844;Antro da Rainha Donarânia;90;9;0;0;0;0
+Floresta dos Arvraknídeos;175;Domínio Ancestral;90;8;0;0;0;0
+Floresta dos Arvraknídeos;781;Clareira do Carvalho Mole;140;9;0;0;0;0
+Gelatésima Dimensão;77;Gelatésima Dimensão;60;17;0;0;0;0
+Horamundo;885;Koliseu - Duelo;0;41;0;0;0;0
+Horamundo;1122;Koliseu - Equipes;0;44;0;0;0;0
+Horamundo;1123;Koliseu - Treinamento;0;268;0;0;0;0
+Horamundo;1121;Relógio do Caos;0;3;0;0;0;0
+Horamundo;1124;Trechos do Mundo;0;1;0;0;0;0
+Ilha de Frigost;1115;Hall de guilda frigostiana;0;6;0;0;0;0
+Ilha de Frigost;625;Mar Kador;50;12;0;0;0;0
+Ilha de Frigost;601;Burgo;80;222;93;4;1;4
+Ilha de Frigost;600;Porto Gélido;80;65;35;4;5;59
+Ilha de Frigost;602;Campos de Gelo;110;160;158;4;6;86
+Ilha de Frigost;617;Estufa do Papamute Real;120;7;0;0;0;0
+Ilha de Frigost;604;Floresta dos Pinheiros Perdidos;130;221;211;5;9;183
+Ilha de Frigost;615;Lago Congelado;130;92;87;5;8;35
+Ilha de Frigost;609;Berço da Alma;140;76;72;6;7;53
+Ilha de Frigost;618;Escavação do Pingwin Real;140;7;0;0;0;0
+Ilha de Frigost;619;Destroços do Ogrolandês Avoado;150;7;0;0;0;0
+Ilha de Frigost;610;Lágrimas de Uronigrido;150;47;43;3;7;42
+Ilha de Frigost;622;Cavernas dos Gelifox;160;31;31;4;0;0
+Ilha de Frigost;606;Garganta Spargo;160;45;38;4;4;23
+Ilha de Frigost;620;Hipogeu do Obsidemônio;160;11;0;0;0;0
+Ilha de Frigost;603;Vilarejo Soterrado;160;75;31;5;1;7
+Ilha de Frigost;605;Floresta Petrificada;170;83;78;4;4;38
+Ilha de Frigost;621;Toca Gelifox;170;13;0;0;0;0
+Ilha de Frigost;623;Antro do Kwentro;180;9;0;0;0;0
+Ilha de Frigost;753;Colmeia dos Glursos;180;22;22;5;0;0
+Ilha de Frigost;626;Grutas Geladas;180;3;0;0;0;0
+Ilha de Frigost;611;Monte Tórrido;180;23;23;3;2;15
+Ilha de Frigost;608;Presas de Vidro;180;47;44;5;3;23
+Ilha de Frigost;752;Antecâmara dos Glursos;190;8;0;0;0;0
+Ilha de Frigost;788;Bastião das Legiões Frias;190;27;24;4;2;18
+Ilha de Frigost;624;Cavernas do Kolosso;190;11;0;0;0;0
+Ilha de Frigost;787;Curtume Escarlate;190;31;27;4;0;0
+Ilha de Frigost;616;Entrada do Castelo de Traspafrent;190;10;0;0;1;2
+Ilha de Frigost;785;Jardins de Inverno;190;30;28;4;1;1
+Ilha de Frigost;786;Muralha de Vento;190;33;29;4;0;0
+Ilha de Frigost;795;Pé da Torre da Clepsidra;190;10;0;0;3;13
+Ilha de Frigost;835;Barriga da Baleia;200;8;0;0;0;0
+Ilha de Frigost;794;Calabouço do Conde Traspafrent;200;33;0;0;0;0
+Ilha de Frigost;892;Caserna do Dia Sem Fim;200;29;29;4;0;0
+Ilha de Frigost;903;Cervejaria do rei Dazak;200;7;0;0;0;0
+Ilha de Frigost;897;Destroços Silenciosos;200;37;25;4;4;40
+Ilha de Frigost;793;Forjafria de Missiz Frizz;200;12;0;0;0;0
+Ilha de Frigost;790;Laboratório de Nileza;200;12;0;0;0;0
+Ilha de Frigost;893;Mirante de Ilyzaelle;200;12;0;0;0;0
+Ilha de Frigost;902;Reino dos Martegelos;200;30;21;4;2;8
+Ilha de Frigost;834;Rochedo dos Feralbatrozes;200;10;10;4;1;4
+Ilha de Frigost;792;Salões Privados de Klim;200;14;0;0;0;0
+Ilha de Frigost;789;Torre da Clepsidra;200;18;18;4;0;0
+Ilha de Frigost;899;Torre de Bethel;200;10;0;0;0;0
+Ilha de Frigost;791;Transportador de Sylargh;200;13;0;0;0;0
+Ilha de Grobe;952;Cemitério de Grobe;150;36;29;4;6;80
+Ilha de Grobe;955;Monte das Tumbas;160;40;26;4;2;41
+Ilha de Grobe;953;Tumba do Xogum Tofugawa;160;7;0;0;0;0
+Ilha de Grobe;954;Morada dos Espíritos;170;7;0;0;0;0
+Ilha de Kifril;652;Floresta Nevada;180;17;16;5;5;17
+Ilha de Kifril;651;Planície de Kifril;180;9;9;5;1;4
+Ilha de Kifril;650;Porto de Kifril;180;4;0;0;0;0
+Ilha de Kifril;653;Mina abandonada de Kifril;190;9;0;0;0;0
+Ilha de Moon;93;Praia da Tartaruga;40;33;30;8;4;63
+Ilha de Moon;166;Floresta das Máscaras;50;10;10;4;2;6
+Ilha de Moon;700;Vilarejo Kanibola;60;7;0;0;0;0
+Ilha de Moon;167;Caminho do Crânio;80;20;15;4;4;12
+Ilha de Moon;846;Barco do Tchuke;90;7;0;0;0;0
+Ilha de Moon;165;Selva Proibida;90;15;11;4;2;8
+Ilha de Moon;847;Árvore de Moon;100;7;0;0;0;0
+Ilha de Nataw;321;Calabouço de Nataw;40;7;0;0;0;0
+Ilha de Nataw;320;Refúgio de Nataw;40;45;38;5;5;18
+Ilha de Nataw;759;Caverna de Nataw;100;7;0;0;0;0
+Ilha de Nataw;757;Terra de Nataw;100;54;50;5;2;4
+Ilha de Nataw;760;Casa do Papai Nowel;170;7;0;0;0;0
+Ilha de Nataw;758;Taiga de Nataw;170;22;21;4;2;6
+Ilha de Otomai;467;Cemitério da Ilha de Otomai;1;1;0;0;1;1
+Ilha de Otomai;452;Sul do Mar Mota;10;4;0;0;0;0
+Ilha de Otomai;466;Vilarejo Costeiro;10;34;0;0;4;13
+Ilha de Otomai;465;Vilarejo das Planícies Gramadas;10;30;0;0;2;2
+Ilha de Otomai;451;Ilha dos Náufragos;25;22;18;7;2;11
+Ilha de Otomai;453;Praia de Coral;40;147;140;9;5;75
+Ilha de Otomai;460;Gruta Hesca;50;7;0;0;0;0
+Ilha de Otomai;461;Arca de Otomai;60;6;0;0;0;0
+Ilha de Otomai;474;Porão da Arca de Otomai;65;7;0;0;0;0
+Ilha de Otomai;473;Laboratório Secreto;100;5;0;0;0;0
+Ilha de Otomai;454;Planícies Gramadas;100;70;64;6;8;238
+Ilha de Otomai;457;Turfeira Sem Fundo;100;25;23;4;5;53
+Ilha de Otomai;470;Canal do Rasgabola;110;9;0;0;0;0
+Ilha de Otomai;500;Cemitério do Vilarejo dos Zoths;110;1;0;0;1;2
+Ilha de Otomai;471;Turfeira Nauseabunda;110;15;15;4;4;20
+Ilha de Otomai;469;Vilarejo do Dossel;120;81;62;5;0;0
+Ilha de Otomai;468;Vilarejo dos Zoths;120;17;17;5;0;0
+Ilha de Otomai;462;Clareira de Floramor;130;7;0;0;0;0
+Ilha de Otomai;455;Selva Obscura;130;65;63;7;6;131
+Ilha de Otomai;463;Laboratório do Tynril;140;7;0;0;0;0
+Ilha de Otomai;472;Folhagem da Árvore Hakam;150;29;28;3;5;16
+Ilha de Otomai;464;Tronco da Árvore Hakam;150;30;29;5;0;0
+Ilha de Otomai;459;Dossel do Kimbo;160;7;0;0;0;0
+Ilha de Otomai;783;Antro do Kralamor Gigante;180;3;0;0;0;0
+Ilha de Pandala;1114;Hall de guilda pandaliana;0;4;0;0;0;0
+Ilha de Pandala;942;Plantala;100;32;23;4;6;111
+Ilha de Pandala;951;Vilarejo de Pandala;100;72;0;0;10;83
+Ilha de Pandala;946;Bambuzal de Damadríade;110;7;0;0;0;0
+Ilha de Pandala;941;Akwadala;120;43;33;4;8;320
+Ilha de Pandala;944;Terradala;120;36;28;4;3;64
+Ilha de Pandala;945;Ardala;130;43;30;4;4;75
+Ilha de Pandala;948;Ateliê do Tanukui San;130;8;0;0;0;0
+Ilha de Pandala;943;Fogodala;130;46;29;4;1;74
+Ilha de Pandala;947;Vale da Dama das Águas;130;7;0;0;0;0
+Ilha de Pandala;950;Dojo do Vento;140;7;0;0;0;0
+Ilha de Pandala;949;Fábrica de Fox de Artifício;140;7;0;0;0;0
+Ilha de Pandala;965;Jardim secreto de Pandala;200;2;0;0;0;0
+Ilha de Pandala;960;Taberna Proibida;200;16;0;0;0;0
+Ilha de Paskwak;910;Mina Achocolatada;50;16;15;4;0;0
+Ilha de Paskwak;913;Forja dos Waddicts;60;7;0;0;0;0
+Ilha de Paskwak;911;Jardins de Creme;120;19;15;4;1;26
+Ilha de Paskwak;914;Smagularia;130;8;0;0;0;0
+Ilha de Paskwak;912;Laboratórios dos Chocomantes;200;17;13;4;0;0
+Ilha de Paskwak;915;Templo do deus Kau;200;7;0;0;0;0
+Ilha de Rok;850;Altos do Skarcéu;15;9;0;0;0;0
+Ilha do Minotoror;209;Ilha do Minotoror;110;17;16;4;2;18
+Ilha do Minotoror;319;Labirinto do Minotoror;110;26;0;0;0;0
+Ilha do Minotoror;210;Centro do Labirinto do Minotoror;120;14;0;0;0;0
+Ilha dos Wabbits;161;Ilha da Cenouwa;40;75;59;5;9;166
+Ilha dos Wabbits;164;Ilha da Coroa;50;26;15;4;13;76
+Ilha dos Wabbits;163;Ilha das Tumbas;50;23;15;2;5;41
+Ilha dos Wabbits;162;Ilha do Waldo;50;19;13;2;5;53
+Ilha dos Wabbits;537;Castelo do Wei Wabbit;60;7;0;0;0;0
+Ilha dos Wabbits;25;Túneis Subterrâneos dos Wabbits;70;2;2;1;0;0
+Ilha dos Wabbits;538;Toca do Wei Wabbit;80;7;0;0;0;0
+Ilha dos Wabbits;817;Galerias abandonadas;110;7;7;5;3;18
+Ilha dos Wabbits;798;Laboratórios abandonados;110;18;18;5;3;12
+Ilhas do Mar Kador;501;Ilha Estitch;180;11;0;0;0;0
+Ilhas do Mar Mota;1120;Algum lugar;0;5;0;0;0;0
+Ilhas do Mar Mota;799;Ilha de Pamapelche;90;7;7;4;3;21
+Ilhas do Mar Mota;801;Túnel de Pamapelche;90;9;0;0;9;47
+Ilhas do Mar Mota;800;Teatro de Dramak;100;8;0;0;0;0
+Ilhas do Mar Mota;848;Ilha Misteriosa;140;4;0;0;0;0
+Incarnam;1035;Beta;0;9;0;0;0;0
+Incarnam;1125;Dofus Games;0;10;0;0;0;0
+Incarnam;450;Caminho das almas;1;10;8;4;3;27
+Incarnam;441;Rocha da Fênix;1;0;0;0;0;0
+Incarnam;448;Taberna;1;2;0;0;0;0
+Incarnam;446;Templo Celeste;1;3;0;0;0;0
+Incarnam;536;Tutorial;1;5;0;0;5;5
+Incarnam;444;Campos;5;17;11;4;3;157
+Incarnam;443;Floresta;5;10;8;3;3;64
+Incarnam;442;Lago;5;15;11;3;4;118
+Incarnam;778;Mina;5;7;0;0;1;55
+Incarnam;445;Pastagens;5;9;7;4;3;27
+Incarnam;449;Cemitério;10;8;7;4;2;8
+Incarnam;447;Cripta do Kardorim;10;8;0;0;0;0
+Incarnam;815;Rabo do Dragão;120;6;0;0;0;0
+Ingloriom;901;Domínio dos Deuses;200;4;0;0;0;0
+Labirinto do Dragão-Porco;200;Labirinto do Dragão-Porco;90;29;0;0;2;6
+Labirinto do Dragão-Porco;154;Antro do Dragão-Porco;100;15;0;0;0;0
+Modo estratégico;1036;Mapas de combate;0;13;0;0;0;0
+Modo estratégico;895;Modo estratégico;0;0;0;0;0;0
+Montanha dos Koalaks;182;Vilarejo dos Criadores;1;70;0;0;5;31
+Montanha dos Koalaks;232;Pântanos Nauseabundos;40;43;39;4;1;43
+Montanha dos Koalaks;233;Pântanos Sem Fundo;60;25;25;4;1;24
+Montanha dos Koalaks;235;Território dos Dragoperus Selvagens;60;82;76;3;8;103
+Montanha dos Koalaks;234;Floresta de Kaliptus;70;39;39;4;5;69
+Montanha dos Koalaks;253;Desfiladeiro Selvagem;80;45;45;8;7;76
+Montanha dos Koalaks;231;Lagos Encantados;80;99;66;4;13;245
+Montanha dos Koalaks;808;Antro do Tronkoso;100;6;0;0;0;0
+Montanha dos Koalaks;223;Caverna do Tronkoso;100;7;0;0;0;0
+Montanha dos Koalaks;230;Cemitério Primitivo;110;45;45;4;2;18
+Montanha dos Koalaks;275;Vale da Mortfataw;110;22;22;5;4;22
+Montanha dos Koalaks;254;Toca do Skonk;120;9;0;0;0;0
+Osavora;1041;Torrzbz Bolzabz;160;19;17;4;0;0
+Osavora;1044;Posto de Controle do Supervizovo;170;3;0;0;0;0
+Osavora;1046;Altar da Dilaceradora;200;3;0;0;0;0
+Osavora;1045;Bosque do Venerável;200;2;0;0;0;0
+Osavora;1040;Osavana;200;52;49;12;0;0
+Osavora;1047;Rabo de Gargandyas;200;6;0;0;0;0
+Osavora;1042;Reserva Peluda;200;11;10;5;0;0
+Osavora;1039;Templo de Gargandyas;200;3;0;0;0;0
+Osavora;1043;Vilarejo Reirrim;200;24;20;3;0;0
+Pesadelo dos Devastadores;972;Batalha da Aurora Púrpura;200;7;0;0;0;0
+Pesadelo dos Devastadores;1015;Longo Descendor;200;2;0;0;0;0
+Pesadelo dos Devastadores;971;Pesadelo dos Devastadores;200;31;25;4;0;0
+Plano Astral;1032;Imaginarium;200;5;0;0;0;0
+Plano Astral;963;Mundo dos Espíritos;200;8;0;0;0;0
+Planícies de Cania;1033;Anfiteatro do Koliseu;0;4;0;0;0;0
+Planícies de Cania;76;Vilarejo dos Diabretes;30;20;0;0;0;0
+Planícies de Cania;334;Baía de Cania;40;43;43;6;5;37
+Planícies de Cania;816;Mina dos Dopels;40;6;6;6;8;47
+Planícies de Cania;178;Planície dos Porkassos;40;94;73;4;13;72
+Planícies de Cania;62;Vilarejo dos Dopels;40;30;21;12;11;81
+Planícies de Cania;68;Campos de Cania;50;199;195;4;16;826
+Planícies de Cania;56;Lago de Cania;50;104;99;8;18;304
+Planícies de Cania;54;Maciço de Cania;50;162;152;4;11;224
+Planícies de Cania;493;Claustro dos Blops;60;15;0;0;0;0
+Planícies de Cania;525;Estradas Rochosas;60;220;196;14;21;364
+Planícies de Cania;70;Planícies Rochosas;60;94;93;4;7;30
+Planícies de Cania;521;Picos de Cania;80;68;63;4;14;108
+Planícies de Cania;55;Morada do Corvoc;100;15;15;4;5;30
+Planícies de Cania;1038;Biblioteca do Mestre Corvoc;110;16;15;4;0;0
+Planícies de Cania;69;Bosque de Litneg;110;64;60;11;13;407
+Planícies de Cania;211;Sala de leitura do Mestre Corvoc;110;5;0;0;0;0
+Planícies de Cania;796;Antro do Blop Arco-íris Real;120;2;0;0;0;0
+Planícies de Cania;523;Circo de Cania;120;37;30;4;6;94
+Planícies de Cania;818;Viveiro do Altostruz;130;7;0;0;0;0
+Planícies de Cania;518;Estepes de Cania;140;94;93;4;15;210
+Planícies de Cania;541;Casa de Bob, o Enutrof;150;4;0;0;0;0
+Planícies de Cania;519;Dentes de Pedra;150;111;96;5;16;225
+Planícies de Cania;809;Vilarejo dos Kanigs;150;34;21;5;18;126
+Planícies de Cania;811;Gruta da Kanígrula;160;9;0;0;0;0
+Planícies de Cania;900;Cânticos Petrificados;200;0;0;0;0;0
+Prisão de Madrestam;34;Prisão de Madrestam;0;4;0;0;2;3
+Profundezas de Astrub;934;Arco de Vili;200;1;0;0;0;0
+Profundezas de Sufokia;868;Abismo de R'lyugluglu;200;11;9;5;2;16
+Profundezas de Sufokia;861;Antiga Sufokia;200;11;9;4;2;16
+Profundezas de Sufokia;860;Cidade submarina;200;15;9;3;3;9
+Profundezas de Sufokia;863;Domínio dos Triatuns;200;10;9;3;3;10
+Profundezas de Sufokia;864;Fenda dos Triatuns;200;14;9;4;2;17
+Profundezas de Sufokia;867;Fosso de R'lyugluglu;200;9;9;4;3;21
+Profundezas de Sufokia;869;Navio do Capitão Meno;200;7;0;0;0;0
+Profundezas de Sufokia;870;Palácio de Dentinea;200;7;0;0;0;0
+Profundezas de Sufokia;866;Plataforma de R'lyugluglu;200;13;9;3;3;11
+Profundezas de Sufokia;865;Profundezas dos Triatuns;200;10;9;5;2;16
+Profundezas de Sufokia;871;Templo de Katulu;200;7;0;0;0;0
+Profundezas de Sufokia;862;Vestígios submersos;200;10;9;5;2;16
+Relógio de Xelor;921;Relógio de Xelor;200;4;0;0;0;0
+Rio para Externam;962;Curso do Akeranzu;170;6;0;0;1;1
+Sacos de Viagem;851;Sacos de Viagem;0;51;0;0;0;0
+Santuário dos Jardins Eternos;1128;Reserva de Beladona;0;8;0;0;0;0
+Santuário dos Jardins Eternos;1130;Castelo do Santuário;200;18;18;4;0;0
+Santuário dos Jardins Eternos;1127;Claustro dos Protetores;200;7;7;16;0;0
+Santuário dos Jardins Eternos;1129;Corte de Ephedra;200;8;0;0;0;0
+Santuário dos Jardins Eternos;1126;Obra Monocromática;200;10;0;0;0;0
+Sonho do Mundo dos Doze;923;Ankama;20;14;0;0;0;0
+Sonho do Mundo dos Doze;924;Pesadelo de Perro;50;14;0;0;0;0
+Sonho do Mundo dos Doze;877;Sonho de Terrakurial;190;4;0;0;0;0
+Sonho do Mundo dos Doze;938;Domínio de Draconiros;200;3;0;0;0;0
+Sonho do Mundo dos Doze;922;Regiões Oníricas;200;34;0;0;0;0
+Sonho do Mundo dos Doze;904;Sonhos Infinitos;200;177;0;0;0;0
+Sramvil;827;Vielas dos Canais Keleto;120;40;30;4;3;12
+Sramvil;830;Ringue do Capitão Skarlat;130;4;0;0;0;0
+Sramvil;828;Catacombras;170;35;20;4;0;0
+Sramvil;831;Porão do Toxolias;180;4;0;0;0;0
+Sramvil;829;Cumes Tenebrosos;200;26;19;4;0;0
+Sramvil;833;Distrito dos conquistadores;200;17;15;4;0;0
+Sramvil;832;Trono da Corte Sombria;200;4;0;0;0;0
+Torre das ordens;986;Bonta - andar 1;10;0;0;0;0;0
+Torre das ordens;995;Bonta - andar 10;10;0;0;0;0;0
+Torre das ordens;996;Bonta - andar 11;10;0;0;0;0;0
+Torre das ordens;997;Bonta - andar 12;10;0;0;0;0;0
+Torre das ordens;998;Bonta - andar 13;10;0;0;0;0;0
+Torre das ordens;987;Bonta - andar 2;10;0;0;0;0;0
+Torre das ordens;988;Bonta - andar 3;10;0;0;0;0;0
+Torre das ordens;989;Bonta - andar 4;10;0;0;0;0;0
+Torre das ordens;990;Bonta - andar 5;10;0;0;0;0;0
+Torre das ordens;991;Bonta - andar 6;10;0;0;0;0;0
+Torre das ordens;992;Bonta - andar 7;10;0;0;0;0;0
+Torre das ordens;993;Bonta - andar 8;10;0;0;0;0;0
+Torre das ordens;994;Bonta - andar 9;10;0;0;0;0;0
+Torre das ordens;999;Brakmar - andar 1;10;0;0;0;0;0
+Torre das ordens;1008;Brakmar - andar 10;10;0;0;0;0;0
+Torre das ordens;1009;Brakmar - andar 11;10;0;0;0;0;0
+Torre das ordens;1000;Brakmar - andar 2;10;0;0;0;0;0
+Torre das ordens;1001;Brakmar - andar 3;10;0;0;0;0;0
+Torre das ordens;1002;Brakmar - andar 4;10;0;0;0;0;0
+Torre das ordens;1003;Brakmar - andar 5;10;0;0;0;0;0
+Torre das ordens;1004;Brakmar - andar 6;10;0;0;0;0;0
+Torre das ordens;1005;Brakmar - andar 7;10;0;0;0;0;0
+Torre das ordens;1006;Brakmar - andar 8;10;0;0;0;0;0
+Torre das ordens;1007;Brakmar - andar 9;10;0;0;0;0;0
+Torre das ordens;1012;Brakmar - térreo;10;0;0;0;0;0
+Wukin e Wukang;959;Lembrança de Imagiro;200;4;0;0;0;0
+Wukin e Wukang;958;Memória de Orukam;200;4;0;0;0;0
+Wukin e Wukang;957;Reino de Papel;200;35;32;4;2;34
+Wukin e Wukang;956;Reino de Tinta;200;32;30;4;2;35
+Xelorium;836;Caminhos de Ontem;110;29;27;4;0;0
+Xelorium;839;Megálito de Fraktal;120;4;0;0;0;0
+Xelorium;837;Dia de Hoje;160;26;25;4;0;0
+Xelorium;840;Relogium de XLII;170;3;0;0;0;0
+Xelorium;838;Amanhã Incerto;200;23;23;4;0;0
+Xelorium;841;Olho de Vórtex;200;6;0;0;0;0
+Zona privada;859;Maelstrom de Gazarra;0;26;0;0;0;0
+Zona privada;751;Prisão dos GM;0;3;0;0;1;1
+Éter;961;Fronteira dos Universos;100;1;0;0;0;0
+Éter;936;Pirâmide Ocre;200;1;0;0;0;0
+Éter;937;Árvore dos Errantes;200;1;0;0;0;0
