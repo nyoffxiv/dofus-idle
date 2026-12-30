@@ -1270,3 +1270,11 @@ strong, b { color: var(--creme); }
 .rodape__grade{align-items:center}
 @media(max-width:600px){.hero__conteudo{padding-bottom:15vh}.hero__logo .idle-crest{width:108px}.inner-page{padding-top:85px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+.pilar__icone {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+.pilar__icone img { width: 56px; height: 56px; object-fit: contain; }
+.btn-baixar > img { object-fit: contain; }
